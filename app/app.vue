@@ -31,22 +31,24 @@ useSeoMeta({
   <UApp>
     <UHeader>
       <template #left>
-        <NuxtLink to="/" class="text-xl font-bold">
+        <NuxtLink
+          to="/"
+          class="text-xl font-bold"
+        >
           <NavbarComponent />
         </NuxtLink>
       </template>
-      
-      
+
       <template #center>
         <UNavigationMenu :items="items" />
       </template>
-      
+
       <template #right>
         <!-- <UButton icon="i-lucide-shopping-cart" /> -->
         <!-- <UButton icon="i-lucide-user" variant="ghost" /> -->
       </template>
     </UHeader>
-    
+
     <UMain>
       <NuxtPage />
     </UMain>
